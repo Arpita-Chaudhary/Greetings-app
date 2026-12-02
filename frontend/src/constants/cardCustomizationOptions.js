@@ -1,0 +1,103 @@
+export const FONT_OPTIONS = [
+  {
+    id: 'serif',
+    label: 'Classic Serif',
+    fontFamily: "'Playfair Display', Georgia, serif",
+    canvasFont: 'Georgia, serif',
+    messageSize: '1.05rem',
+    canvasSize: 30,
+  },
+  {
+    id: 'sans',
+    label: 'Modern Sans',
+    fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif",
+    canvasFont: 'system-ui, -apple-system, sans-serif',
+    messageSize: '1rem',
+    canvasSize: 28,
+  },
+  {
+    id: 'script',
+    label: 'Handwritten',
+    fontFamily: "'Caveat', cursive",
+    canvasFont: "'Segoe Script', 'Comic Sans MS', cursive",
+    messageSize: '1.45rem',
+    canvasSize: 36,
+  },
+  {
+    id: 'editorial',
+    label: 'Elegant Georgia',
+    fontFamily: "Georgia, 'Times New Roman', serif",
+    canvasFont: "'Times New Roman', Georgia, serif",
+    messageSize: '1.04rem',
+    canvasSize: 30,
+  },
+];
+
+export const TEXT_COLOR_OPTIONS = [
+  { id: 'original', label: 'Original', color: null },
+  { id: 'espresso', label: 'Espresso', color: '#3B2820' },
+  { id: 'navy', label: 'Deep Navy', color: '#1E2C42' },
+  { id: 'forest', label: 'Forest Sage', color: '#21332C' },
+  { id: 'plum', label: 'Plum Wine', color: '#42223E' },
+  { id: 'terracotta', label: 'Terracotta', color: '#9E3E26' },
+  { id: 'charcoal', label: 'Charcoal', color: '#26232B' },
+];
+
+export const BACKGROUND_OPTIONS = [
+  {
+    id: 'original',
+    label: 'Original Design',
+    gradient: null,
+    borderColor: null,
+    startColor: '#FFF3E6',
+    endColor: '#FDE2D2',
+  },
+  {
+    id: 'warm-peach',
+    label: 'Warm Peach',
+    gradient: 'linear-gradient(135deg, #FFF3E6 0%, #FDE2D2 100%)',
+    borderColor: '#F3C5AE',
+    startColor: '#FFF3E6',
+    endColor: '#FDE2D2',
+  },
+  {
+    id: 'soft-lavender',
+    label: 'Soft Lavender',
+    gradient: 'linear-gradient(135deg, #F8EFF9 0%, #EADAF3 100%)',
+    borderColor: '#D9BEE8',
+    startColor: '#F8EFF9',
+    endColor: '#EADAF3',
+  },
+  {
+    id: 'mint-botanical',
+    label: 'Mint Botanical',
+    gradient: 'linear-gradient(135deg, #F1F8F4 0%, #DCEEE4 100%)',
+    borderColor: '#BDDBC9',
+    startColor: '#F1F8F4',
+    endColor: '#DCEEE4',
+  },
+  {
+    id: 'sky-pastel',
+    label: 'Sky Pastel',
+    gradient: 'linear-gradient(135deg, #EEF4FC 0%, #DCE8FA 100%)',
+    borderColor: '#BDD1F0',
+    startColor: '#EEF4FC',
+    endColor: '#DCE8FA',
+  },
+  {
+    id: 'honey-cream',
+    label: 'Honey Cream',
+    gradient: 'linear-gradient(135deg, #FFF8E6 0%, #FCE6BA 100%)',
+    borderColor: '#EECF8E',
+    startColor: '#FFF8E6',
+    endColor: '#FCE6BA',
+  },
+  {
+    id: 'rose-blush',
+    label: 'Rose Blush',
+    gradient: 'linear-gradient(135deg, #FDF1F4 0%, #FADCE5 100%)',
+    borderColor: '#ECC0CE',
+    startColor: '#FDF1F4',
+    endColor: '#FADCE5',
+  },
+];

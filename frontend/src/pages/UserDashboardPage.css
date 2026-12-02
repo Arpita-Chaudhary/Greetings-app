@@ -1,0 +1,151 @@
+.user-dash-hero {
+  background: radial-gradient(circle at top right, #fdf0ec 0%, #faf8f5 58%);
+  border-bottom: 1px solid var(--border-light);
+  padding: 48px 0;
+}
+
+.user-dash-hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.user-dash-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 3.6vw, 2.6rem);
+  margin-bottom: 8px;
+}
+
+.user-dash-title span {
+  color: var(--accent-primary);
+  font-style: italic;
+}
+
+.user-dash-subtitle {
+  color: var(--text-secondary);
+  max-width: 560px;
+}
+
+.user-dash-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.user-dash-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 24px;
+}
+
+.user-profile-card,
+.user-occasions-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+}
+
+.user-profile-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.user-profile-avatar {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-primary), #f2a679);
+  color: #ffffff;
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-profile-header h2 {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  margin-bottom: 4px;
+}
+
+.user-role-tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background-color: var(--accent-sage-soft);
+  color: var(--accent-sage);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.user-profile-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-light);
+}
+
+.user-detail-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+}
+
+.user-occasions-card h2 {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  margin-bottom: 6px;
+}
+
+.user-occasions-card p {
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+  margin-bottom: 18px;
+}
+
+.user-occasion-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.user-occasion-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.user-occasion-pill:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+@media (max-width: 860px) {
+  .user-dash-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .user-profile-card,
+  .user-occasions-card {
+    padding: 22px 18px;
+  }
+}

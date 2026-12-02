@@ -1,0 +1,187 @@
+.greeting-card-item {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.greeting-card-item:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--border-medium);
+}
+
+.greeting-card-item:hover .greeting-card-motif {
+  transform: scale(1.06);
+}
+
+.greeting-card-cover-link {
+  display: block;
+  padding: 14px 14px 0;
+}
+
+.greeting-card-cover {
+  border-radius: 12px;
+  padding: 12px;
+  min-height: 220px;
+  display: flex;
+  border: 1px solid transparent;
+}
+
+.greeting-card-inner-frame {
+  width: 100%;
+  border: 1.5px dashed;
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.greeting-card-badges {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.greeting-card-category-pill {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.greeting-card-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 9px;
+  border-radius: var(--radius-pill);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.greeting-card-status-pill.trending {
+  background-color: #fff2e8;
+  color: #c75022;
+}
+
+.greeting-card-status-pill.featured {
+  background-color: #fef9e7;
+  color: #a67113;
+}
+
+.greeting-card-motif {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px 0;
+  transition: transform var(--transition-fast);
+}
+
+.greeting-card-main-emoji {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.greeting-card-thumb-img {
+  width: 78px;
+  height: 78px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  box-shadow: var(--shadow-sm);
+}
+
+.greeting-card-ornament {
+  font-size: 1.25rem;
+  opacity: 0.85;
+}
+
+.greeting-card-snippet {
+  font-family: var(--font-serif);
+  font-size: 0.88rem;
+  font-style: italic;
+  text-align: center;
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  opacity: 0.88;
+}
+
+.greeting-card-body {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  flex: 1;
+}
+
+.greeting-card-title {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.greeting-card-subtitle {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.greeting-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-light);
+}
+
+.greeting-card-stats {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.greeting-card-stats span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.greeting-card-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--accent-primary);
+  background-color: var(--accent-primary-soft);
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast),
+    background var(--transition-fast), color var(--transition-fast);
+}
+
+.greeting-card-action:hover {
+  background: var(--accent-gradient);
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(224, 99, 81, 0.25);
+}

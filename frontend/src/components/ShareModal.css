@@ -1,0 +1,114 @@
+.share-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 110;
+  background-color: rgba(38, 35, 43, 0.55);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.share-modal-card {
+  width: 100%;
+  max-width: 520px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-lg);
+}
+
+.share-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.share-modal-header h3 {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+}
+
+.share-modal-close {
+  border: 1px solid var(--border-light);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.share-modal-desc {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  margin-bottom: 18px;
+}
+
+.share-link-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.share-link-box input {
+  flex: 1;
+  min-width: 0;
+  padding: 11px 13px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-light);
+  background-color: var(--bg-page);
+  color: var(--text-secondary);
+  font-size: 0.86rem;
+}
+
+.share-channels-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.share-channel-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 1px solid var(--border-light);
+  cursor: pointer;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.share-channel-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+.share-channel-btn.whatsapp {
+  background-color: #eef8f1;
+  color: #1f7a43;
+  border-color: #cbead5;
+}
+
+.share-channel-btn.email {
+  background-color: #eef3fa;
+  color: #3d5a80;
+  border-color: #cbd9ec;
+}
+
+.share-channel-btn.native {
+  background-color: var(--accent-primary-soft);
+  color: var(--accent-primary);
+  border-color: #f3c5ae;
+}

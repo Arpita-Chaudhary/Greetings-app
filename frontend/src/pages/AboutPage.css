@@ -1,0 +1,179 @@
+.about-hero {
+  background: radial-gradient(circle at top left, #eef5f1 0%, #faf8f5 60%);
+  border-bottom: 1px solid var(--border-light);
+  padding: 60px 0 54px;
+}
+
+.about-hero-inner {
+  max-width: 760px;
+}
+
+.about-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4vw, 2.9rem);
+  line-height: 1.18;
+  margin-bottom: 16px;
+}
+
+.about-title span {
+  color: var(--accent-primary);
+  font-style: italic;
+}
+
+.about-lead {
+  font-size: 1.08rem;
+  color: var(--text-secondary);
+}
+
+.about-story-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.about-story-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+}
+
+.about-story-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background-color: var(--accent-primary-soft);
+  color: var(--accent-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.about-story-card h2 {
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  margin-bottom: 12px;
+}
+
+.about-story-card p {
+  color: var(--text-secondary);
+  line-height: 1.75;
+}
+
+.about-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.about-stat-box {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-stat-box strong {
+  font-family: var(--font-serif);
+  font-size: 1.85rem;
+  color: var(--accent-primary);
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+
+.about-stat-box span {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.about-step-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 26px;
+  box-shadow: var(--shadow-sm);
+}
+
+.about-step-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.about-step-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background-color: var(--accent-sage-soft);
+  color: var(--accent-sage);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-step-num {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--border-medium);
+}
+
+.about-step-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.about-step-card p {
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+}
+
+.about-cta-banner {
+  margin-top: 40px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 28px 32px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.about-cta-banner h3 {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  margin-bottom: 4px;
+}
+
+.about-cta-banner p {
+  color: var(--text-secondary);
+}
+
+@media (max-width: 900px) {
+  .about-story-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-hero {
+    padding: 40px 0;
+  }
+
+  .about-story-card,
+  .about-cta-banner {
+    padding: 22px;
+  }
+}
