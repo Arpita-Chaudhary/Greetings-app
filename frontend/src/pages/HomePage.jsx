@@ -168,12 +168,12 @@ function HomePage() {
             <div className="hero-floating-card hero-card-front">
               <div className="hero-card-tag">Birthday</div>
               <div className="hero-card-emoji">🎂</div>
-              <h3>Dear Arpita,</h3>
+              <h3>Dear Mokshita,</h3>
               <p>
                 Wishing you a year filled with sunny mornings, big laughs, and every dream coming
                 true!
               </p>
-              <span className="hero-card-sign">— With love, Mokshita</span>
+              <span className="hero-card-sign">— With love, Arpita</span>
             </div>
           </div>
         </div>
