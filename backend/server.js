@@ -24,6 +24,8 @@ if (!process.env.JWT_SECRET) {
 const defaultOrigins = [
   'http://localhost:5173',
   'https://frontend-ten-pi-44.vercel.app',
+  'https://greetings-app-orcin.vercel.app',
+  'https://greetings-app-git-main-arpita-chaudhary.vercel.app',
 ];
 
 const envOrigins = (process.env.CLIENT_URL || '')
