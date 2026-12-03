@@ -61,7 +61,7 @@ app.use(express.json());
 app.get('/', (req, res) => {
   res.status(200).json({
     success: true,
-    message: 'WarmWishes Greetings API is running.',
+    message: 'Wishora Greetings API is running.',
   });
 });
 

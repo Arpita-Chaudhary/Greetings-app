@@ -29,7 +29,7 @@ function Footer() {
             <span className="footer-logo-badge">
               <Sparkles size={16} />
             </span>
-            <span>WarmWishes</span>
+            <span>Wishora</span>
           </Link>
           <p className="footer-tagline">
             Thoughtfully crafted greeting cards you can personalize in seconds and share with the

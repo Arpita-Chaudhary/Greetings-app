@@ -49,7 +49,7 @@ function AdminLoginPage() {
             <ShieldCheck size={24} />
           </div>
           <span className="section-eyebrow">Admin Portal</span>
-          <h1 className="admin-login-title">Sign in to WarmWishes</h1>
+          <h1 className="admin-login-title">Sign in to Wishora</h1>
           <p className="admin-login-subtitle">
             Manage greeting categories, card designs, and registered users.
           </p>

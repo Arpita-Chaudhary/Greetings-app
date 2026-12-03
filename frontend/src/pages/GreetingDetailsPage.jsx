@@ -194,7 +194,7 @@ function GreetingEditor({ card, relatedCards, initialSearchParams }) {
                   card={card}
                   recipientName="Friend"
                   message={card.defaultMessage}
-                  senderName="WarmWishes"
+                  senderName="Wishora"
                 />
               ) : (
                 <GreetingCardCanvas

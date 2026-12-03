@@ -60,7 +60,7 @@ function SignupPage() {
             <UserPlus size={24} />
           </div>
           <span className="section-eyebrow">Create Account</span>
-          <h1 className="auth-title">Join WarmWishes</h1>
+          <h1 className="auth-title">Join Wishora</h1>
           <p className="auth-subtitle">
             Sign up to explore occasions, personalize greeting cards, and manage your account.
           </p>

@@ -59,7 +59,7 @@ function LoginPage() {
             <LogIn size={24} />
           </div>
           <span className="section-eyebrow">Welcome Back</span>
-          <h1 className="auth-title">Log in to WarmWishes</h1>
+          <h1 className="auth-title">Log in to Wishora</h1>
           <p className="auth-subtitle">
             Sign in to open your personalized user dashboard or the admin studio.
           </p>
@@ -107,7 +107,7 @@ function LoginPage() {
           </form>
 
           <p className="auth-switch-text">
-            New to WarmWishes?{' '}
+            New to Wishora?{' '}
             <Link to="/signup" className="auth-switch-link">
               Create an account
             </Link>

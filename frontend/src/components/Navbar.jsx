@@ -34,7 +34,7 @@ function Navbar() {
           <span className="navbar-logo-badge">
             <Sparkles size={18} />
           </span>
-          <span className="navbar-brand-text">WarmWishes</span>
+          <span className="navbar-brand-text">Wishora</span>
         </Link>
 
         <nav className={`navbar-links ${menuOpen ? 'open' : ''}`} aria-label="Main navigation">

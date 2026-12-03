@@ -36,7 +36,7 @@ function AboutPage() {
             Making heartfelt greetings <span>simple, personal,</span> and joyful.
           </h1>
           <p className="about-lead">
-            WarmWishes was created with one simple goal: helping people celebrate milestones, share
+            Wishora was created with one simple goal: helping people celebrate milestones, share
             festive cheer, and stay connected with meaningful words—without cluttered templates or
             complicated tools.
           </p>
@@ -50,7 +50,7 @@ function AboutPage() {
               <div className="about-story-icon">
                 <Heart size={24} />
               </div>
-              <h2>Why WarmWishes?</h2>
+              <h2>Why Wishora?</h2>
               <p>
                 A thoughtful message at the right moment can brighten someone’s entire week. Whether
                 it is a milestone anniversary, a friend’s graduation, or a quiet thank you, our soft

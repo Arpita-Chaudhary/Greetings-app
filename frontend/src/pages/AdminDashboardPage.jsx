@@ -342,7 +342,7 @@ function AdminDashboardPage() {
               <Sparkles size={17} />
             </span>
             <div>
-              <strong>WarmWishes</strong>
+              <strong>Wishora</strong>
               <span>Admin Studio</span>
             </div>
           </Link>
