@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Heart, Sparkles } from 'lucide-react';
+import { Sparkles } from 'lucide-react';
 import { fetchCategories } from '../api/api';
 import './Footer.css';
 
@@ -87,9 +87,6 @@ function Footer() {
       <div className="footer-bottom">
         <div className="container footer-bottom-inner">
           <p>© {CURRENT_YEAR} WarmWishes. Crafted for meaningful moments.</p>
-          <p className="footer-made-with">
-            Made with <Heart size={14} className="footer-heart" /> using MERN Stack
-          </p>
         </div>
       </div>
     </footer>
