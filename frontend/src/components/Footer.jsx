@@ -4,8 +4,6 @@ import { Sparkles } from 'lucide-react';
 import { fetchCategories } from '../api/api';
 import './Footer.css';
 
-const CURRENT_YEAR = new Date().getFullYear();
-
 function Footer() {
   const [categories, setCategories] = useState([]);
 
@@ -81,12 +79,6 @@ function Footer() {
               </li>
             )}
           </ul>
-        </div>
-      </div>
-
-      <div className="footer-bottom">
-        <div className="container footer-bottom-inner">
-          <p>© {CURRENT_YEAR} WarmWishes. Crafted for meaningful moments.</p>
         </div>
       </div>
     </footer>
