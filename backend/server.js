@@ -21,10 +21,17 @@ if (!process.env.JWT_SECRET) {
   process.exit(1);
 }
 
-const allowedOrigins = (process.env.CLIENT_URL || 'http://localhost:5173')
+const defaultOrigins = [
+  'http://localhost:5173',
+  'https://frontend-ten-pi-44.vercel.app',
+];
+
+const envOrigins = (process.env.CLIENT_URL || '')
   .split(',')
   .map((item) => item.trim().replace(/\/+$/, ''))
   .filter(Boolean);
+
+const allowedOrigins = Array.from(new Set([...defaultOrigins, ...envOrigins]));
 
 // Middleware
 app.use(

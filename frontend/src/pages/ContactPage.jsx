@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { CheckCircle2, Clock, Mail, MapPin, Send } from 'lucide-react';
+import { CheckCircle2, Clock, Mail, Send } from 'lucide-react';
 import './ContactPage.css';
 
 function ContactPage() {
@@ -50,7 +50,7 @@ function ContactPage() {
               </div>
               <div>
                 <h3>Email Us</h3>
-                <p>hello@warmwishes.app</p>
+                <p>choudharyarpita504@gmail.com</p>
                 <span>We usually reply within 1 business day.</span>
               </div>
             </div>
@@ -63,17 +63,6 @@ function ContactPage() {
                 <h3>Support Hours</h3>
                 <p>Mon – Fri, 9:00 AM – 6:00 PM</p>
                 <span>Weekend inquiries are answered on Monday.</span>
-              </div>
-            </div>
-
-            <div className="contact-info-card">
-              <div className="contact-info-icon slate">
-                <MapPin size={20} />
-              </div>
-              <div>
-                <h3>Design Studio</h3>
-                <p>Remote &amp; Community Crafted</p>
-                <span>Designing warm digital cards for celebrations worldwide.</span>
               </div>
             </div>
           </div>

@@ -1,16 +1,39 @@
-const API_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api';
+const isLocalHost =
+  typeof window !== 'undefined' &&
+  (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+
+const DEFAULT_API_URL = isLocalHost
+  ? 'http://localhost:5000/api'
+  : 'https://warmwishes-backend.onrender.com/api';
+
+function normalizeApiBaseUrl(rawUrl) {
+  const trimmed = (rawUrl || '').trim().replace(/\/+$/, '');
+  if (!trimmed) return DEFAULT_API_URL;
+  return trimmed.endsWith('/api') ? trimmed : `${trimmed}/api`;
+}
+
+const API_BASE_URL = normalizeApiBaseUrl(import.meta.env.VITE_API_BASE_URL);
 
 async function apiRequest(endpoint, options = {}) {
   const { headers = {}, ...restOptions } = options;
 
-  const response = await fetch(`${API_BASE_URL}${endpoint}`, {
-    headers: {
-      'Content-Type': 'application/json',
-      ...headers,
-    },
-    ...restOptions,
-  });
+  let response;
+  try {
+    response = await fetch(`${API_BASE_URL}${endpoint}`, {
+      headers: {
+        'Content-Type': 'application/json',
+        ...headers,
+      },
+      ...restOptions,
+    });
+  } catch (err) {
+    if (err.name === 'AbortError') {
+      throw err;
+    }
+    throw new Error(
+      'Unable to reach the server. If the backend is waking up on Render, wait 30–50 seconds and click Try Again.'
+    );
+  }
 
   let payload = null;
   try {
