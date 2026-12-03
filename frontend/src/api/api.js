@@ -4,7 +4,7 @@ const isLocalHost =
 
 const DEFAULT_API_URL = isLocalHost
   ? 'http://localhost:5000/api'
-  : 'https://warmwishes-backend.onrender.com/api';
+  : 'https://greetings-app-ach2.onrender.com/api';
 
 function normalizeApiBaseUrl(rawUrl) {
   const trimmed = (rawUrl || '').trim().replace(/\/+$/, '');
