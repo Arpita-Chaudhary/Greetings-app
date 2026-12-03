@@ -145,35 +145,22 @@
 .greeting-card-footer {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+  justify-content: center;
   padding-top: 12px;
   border-top: 1px solid var(--border-light);
 }
 
-.greeting-card-stats {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  font-size: 0.82rem;
-  color: var(--text-muted);
-}
-
-.greeting-card-stats span {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-}
-
 .greeting-card-action {
+  width: 100%;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  font-size: 0.88rem;
+  justify-content: center;
+  gap: 7px;
+  font-size: 0.9rem;
   font-weight: 600;
   color: var(--accent-primary);
   background-color: var(--accent-primary-soft);
-  padding: 7px 14px;
+  padding: 9px 16px;
   border-radius: var(--radius-pill);
   transition: transform var(--transition-fast), box-shadow var(--transition-fast),
     background var(--transition-fast), color var(--transition-fast);
