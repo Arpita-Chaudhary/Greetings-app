@@ -34,6 +34,8 @@ const envOrigins = (process.env.CLIENT_URL || '')
   .filter(Boolean);
 
 const allowedOrigins = Array.from(new Set([...defaultOrigins, ...envOrigins]));
+const isAllowedVercelPreview = (origin) =>
+  /^https:\/\/greetings-[a-z0-9-]+\.vercel\.app$/.test(origin);
 
 // Middleware
 app.use(
@@ -41,7 +43,10 @@ app.use(
     origin: (origin, callback) => {
       if (!origin) return callback(null, true);
       const normalizedOrigin = origin.replace(/\/+$/, '');
-      if (allowedOrigins.includes(normalizedOrigin)) {
+      if (
+        allowedOrigins.includes(normalizedOrigin) ||
+        isAllowedVercelPreview(normalizedOrigin)
+      ) {
         return callback(null, true);
       }
       const corsError = new Error('CORS policy: Origin not allowed');
